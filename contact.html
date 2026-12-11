@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Ihema Tours & Travel or send a travel inquiry.">
+    <meta name="theme-color" content="#145B43">
+    <title>Contact | Ihema Tours & Travel</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-text"><img src="ihema.img.png" alt="Ihema Logo"></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+            <a href="#booking" class="nav-button">Plan Your Trip ↗</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="booking-section section" id="booking">
+        <div class="container booking-grid">
+
+            <div class="booking-intro">
+                <span class="section-label">LET'S PLAN YOUR JOURNEY</span>
+
+                <h2>Where would you like to <em>go?</em></h2>
+
+                <p>
+                    Share a few details about your plans. Our team will receive
+                    your inquiry and contact you to discuss the next steps.
+                </p>
+
+                <div class="booking-benefit">
+                    <span>✓</span> Flight and travel inquiries
+                </div>
+
+                <div class="booking-benefit">
+                    <span>✓</span> Personalized tourism assistance
+                </div>
+
+                <div class="booking-benefit">
+                    <span>✓</span> Destination and accommodation guidance
+                </div>
+
+                <div class="booking-contact">
+                    <span>Prefer WhatsApp?</span>
+                    <a href="https://wa.me/250788725227" target="_blank" rel="noopener noreferrer">
+                        Chat with our team ↗
+                    </a>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <div class="form-heading">
+                    <span class="section-label">START HERE</span>
+                    <h3>Send a travel inquiry</h3>
+                    <p>Fields marked * are required.</p>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Full name *</label>
+                        <input type="text" id="fullName" autocomplete="name" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address *</label>
+                        <input type="email" id="email" autocomplete="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone / WhatsApp *</label>
+                        <input type="tel" id="phone" autocomplete="tel" placeholder="+250..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service required *</label>
+                        <select id="service" required>
+                            <option value="">Select a service</option>
+                            <option>Domestic Air Ticketing</option>
+                            <option>International Air Ticketing</option>
+                            <option>Flight Reservations</option>
+                            <option>Visa &amp; Travel Assistance</option>
+                            <option>Gorilla Trekking</option>
+                            <option>Wildlife Safaris</option>
+                            <option>Hotels &amp; Accommodation</option>
+                            <option>Bigogwe Experiences</option>
+                            <option>Other Travel Services</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="departure">Departure location</label>
+                        <input type="text" id="departure" placeholder="Where are you travelling from?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" placeholder="Where would you like to go?">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="travelDate">Travel date</label>
+                        <input type="date" id="travelDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="passengers">Number of travellers</label>
+                        <input type="number" id="passengers" min="1" max="100" value="1">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional details</label>
+                    <textarea id="message" rows="4" placeholder="Tell us about your travel plans, preferred dates or questions..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit">
+                    Prepare my inquiry →
+                </button>
+
+                <p class="form-note" id="formMessage" role="status" aria-live="polite">
+                    Your email application will open with your inquiry ready to send.
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+
+            <div class="contact-copy">
+                <span class="section-label">GET IN TOUCH</span>
+
+                <h2>Let's make your next journey <em>happen.</em></h2>
+
+                <p>
+                    Have a question or need help planning your trip?
+                    Contact Ihema Tours &amp; Travel. We would be happy to hear from you.
+                </p>
+
+                <a href="https://wa.me/250788725227" class="btn btn-green" target="_blank" rel="noopener noreferrer">
+                    Chat on WhatsApp ↗
+                </a>
+            </div>
+
+            <div class="contact-details">
+
+                <div class="contact-item">
+                    <span class="contact-icon">☎</span>
+                    <div>
+                        <strong>Phone / WhatsApp</strong>
+                        <a href="https://wa.me/250788725227">+250 788 725 227</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">✉</span>
+                    <div>
+                        <strong>Email</strong>
+                        <a href="mailto:info@ihematrading.com">info@ihematrading.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">⌖</span>
+                    <div>
+                        <strong>Office location</strong>
+                        <span>Inyarurembo, Kiyovu, Nyarugenge, Kigali, Rwanda</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo footer-logo">
+                <img src="ihema.img.png" alt="Ihema Logo">
+            </a>
+            <p>Connecting people to destinations, experiences and opportunities through travel.</p>
+            <div class="footer-tagline">Discover Rwanda. Explore the world.</div>
+        </div>
+
+        <div>
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="destinations.html">Destinations</a>
+        </div>
+
+        <div>
+            <h4>Our Services</h4>
+            <a href="services.html">Air Ticketing</a>
+            <a href="services.html">Visa Assistance</a>
+            <a href="services.html">Wildlife Safaris</a>
+            <a href="services.html">Hotel Booking</a>
+        </div>
+
+        <div>
+            <h4>Contact</h4>
+            <a href="mailto:info@ihematrading.com">Email Us</a>
+            <a href="https://wa.me/250788725227">WhatsApp</a>
+            <a href="contact.html">Office Location</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div>© <span id="year"></span> IHEMA LOGISTICS Ltd. All rights reserved.</div>
+        <div>Travel · Tourism · Air Ticketing</div>
+    </div>
+</footer>
+
+<a href="https://wa.me/250788725227" class="whatsapp-button" target="_blank" rel="noopener noreferrer">
+    ◔ WhatsApp
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
